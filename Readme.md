@@ -34,7 +34,7 @@ La solución utiliza **Aprendizaje por Transferencia (Transfer Learning)** con l
 ├── modelo_plagas_mani.h5   # El "cerebro" del modelo entrenado (pesos y arquitectura)
 ├── README.md               # Documentación del proyecto (este archivo)
 └── requirements.txt        # Dependencias de Python necesarias para el servidor
-
+```
 El Dataset
 El modelo fue entrenado utilizando un dataset especializado que consta de 1720 imágenes de hojas de maní distribuidas en 5 categorías:
 

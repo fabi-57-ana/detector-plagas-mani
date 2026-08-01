@@ -40,7 +40,7 @@ clases = ['ALTERNARIA LEAF SPOT', 'HEALTHY', 'LEAF SPOT (EARLY AND LATE)', 'ROSE
 col1, col2 = st.columns([1, 1])
 
 with col1:
-    st.header("📸 Selección de Imagen")
+    st.header(" Selección de Imagen")
     
     # Buscamos si hay imágenes dentro de la carpeta 'muestras'
     ruta_muestras = "muestras"
@@ -61,7 +61,7 @@ with col1:
         st.image(imagen_para_analizar, caption=f"Muestra seleccionada: {seleccion}", use_container_width=True)
     
     elif metodo_carga == "Galería de muestras" and len(imagenes_muestra) == 0:
-        st.info("💡 Tip: Para usar la galería rápida, guarda imágenes dentro de una carpeta llamada 'muestras'.")
+        st.info(" Tip: Para usar la galería rápida, guarda imágenes dentro de una carpeta llamada 'muestras'.")
         # Forzar a usar el uploader si la carpeta está vacía
         subidor = st.file_uploader("Arrastra o selecciona una foto de tu dispositivo:", type=["jpg", "jpeg", "png"])
         if subidor is not None:
@@ -79,11 +79,11 @@ with col1:
 # 4. PROCESAMIENTO Y DIAGNÓSTICO
 # ==========================================
 with col2:
-    st.header("📊 Diagnóstico del Modelo")
+    st.header(" Diagnóstico del Modelo")
     
     if imagen_para_analizar is not None:
         # Mostramos un botón para iniciar el análisis
-        if st.button("🔍 Iniciar Diagnóstico"):
+        if st.button(" Iniciar Diagnóstico"):
             with st.spinner("La IA está analizando la hoja..."):
                 # 1. Preprocesar la imagen (tal cual como en Colab)
                 img_redimensionada = imagen_para_analizar.resize((224, 224))
@@ -103,9 +103,9 @@ with col2:
                 
                 # 3. Mostrar el resultado de manera atractiva
                 if plaga_predicha == "HEALTHY":
-                    st.success(f"### 🎉 ESTADO: SANA\n**Nivel de Confianza:** {confianza:.2f}%")
+                    st.success(f"###  ESTADO: SANA\n**Nivel de Confianza:** {confianza:.2f}%")
                 else:
-                    st.error(f"### ⚠️ DETECTADO: {plaga_predicha}\n**Nivel de Confianza:** {confianza:.2f}%")
+                    st.error(f"###  DETECTADO: {plaga_predicha}\n**Nivel de Confianza:** {confianza:.2f}%")
                 
                 st.write("---")
                 st.write("**Detalle probabilístico de todas las plagas:**")
