@@ -13,7 +13,7 @@ st.set_page_config(
     layout="wide"  # Diseña la app usando todo el ancho de la pantalla
 )
 
-st.title("🌱 Clasificador Inteligente de Plagas en Hojas de Maní")
+st.title("Clasificador Inteligente de Plagas en Hojas de Maní")
 st.write("Carga una imagen o selecciona una de nuestras muestras para obtener un diagnóstico en tiempo real.")
 
 # ==========================================
